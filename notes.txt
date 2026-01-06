@@ -1,0 +1,5 @@
+git init für den Start // for inizializing respository
+git add <file>                  schiebt die datei in den stage
+git commit -m "filename added"  Speichert die stage in git 
+asdf
+asdfasdfasdf
